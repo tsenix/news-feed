@@ -4,9 +4,9 @@
 <title>TSENIX: новини</title>
 <link>https://github.com/tsenix/news-feed</link>
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Добірка новин за п’ятьма темами. Оновлюється двічі на день.</description>
+<description>Добірка новин за шістьма темами. Оновлюється двічі на день.</description>
 <language>uk</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:40:00 +0200</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:58:00 +0200</lastBuildDate>
 
 <!-- Україна: мир і перемир’я -->
 <item>
@@ -72,6 +72,48 @@
 <category>Україна: мир і перемир’я</category>
 <pubDate>Sat, 12 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261212-2</guid>
+</item>
+
+<!-- Харків -->
+<item>
+<title>Трамваї та тролейбуси Харкова 22 грудня курсують з обмеженнями</title>
+<link>https://gwaramedia.com/u-harkovi-obmezhili-ruh-elektrotransportu-cherez-pereboyi-zi-svitlom/</link>
+<description>Через перебої зі світлом не працюють тролейбуси №20, 24, 34 та 56, ще кілька маршрутів скорочено. Перед поїздкою перевірте актуальну схему. Джерело: Gwara Media з посиланням на міськраду.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 15:53:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-1</guid>
+</item>
+<item>
+<title>Проїзд у Харкові лишається безкоштовним: держава компенсує місту 755 млн грн</title>
+<link>https://my.ua/uk/news/cluster/2026-12-22-gosudarstvo-kompensiruet-besplatnyi-proezd/cf5815df-ee85-4f46-6809-f65eae0fd931</link>
+<description>Місто приєдналося до програми «Державні маршрути підтримки», що діє з 15 грудня до 15 квітня. Для пасажирів метро, трамваїв, тролейбусів і комунальних автобусів нічого не змінюється. Джерело: my.ua.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 08:19:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-2</guid>
+</item>
+<item>
+<title>Харків виділив ще 25 млн грн на ремонт житлових будинків</title>
+<link>https://www.sq.com.ua/ukr/novini/18.12.2026/u-xarkovi-vidilili-shhe-bilse-100-milioniv-na-bezkostovne-metro-tramvayi-ta-troleibusi</link>
+<description>Зміни до бюджету депутати ухвалили на сесії 18 грудня. Ще 104,8 млн грн спрямували на компенсацію безоплатного проїзду. Джерело: Status Quo.</description>
+<category>Харків</category>
+<pubDate>Fri, 18 Dec 2026 13:17:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261218-1</guid>
+</item>
+<item>
+<title>Куди піти на свята: афіша Харкова до початку січня</title>
+<link>https://budutam.com.ua/kharkiv/events</link>
+<description>На Loft Stage Харківської опери 23 грудня «Тоска», 24–28 грудня «Щедрик», 27 грудня «Римські свята». З 25 грудня до 10 січня триває новорічна програма з дельфінами. Джерело: Budutam.</description>
+<category>Харків</category>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261214-1</guid>
+</item>
+<item>
+<title>Біля метро «Академіка Барабашова» планують сучасний транспортний хаб</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/10/novini-harkova-10-grudnya-2026-roku-golovne-za-den/</link>
+<description>Місто почало роботу над проєктом разом із бюро Zaha Hadid Architects. Джерело: Об’єктив з посиланням на мерію.</description>
+<category>Харків</category>
+<pubDate>Thu, 10 Dec 2026 19:11:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261210-1</guid>
 </item>
 
 <!-- Apple -->
