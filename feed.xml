@@ -6,9 +6,25 @@
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Добірка новин за шістьма темами. Оновлюється двічі на день.</description>
 <language>uk</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:58:00 +0200</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 22:05:26 +0200</lastBuildDate>
 
 <!-- Україна: мир і перемир’я -->
+<item>
+<title>Зеленський: святкове припинення вогню може стати першим тривалим</title>
+<link>https://espreso.tv/viyna-z-rosiyeyu-tramp-dav-usi-signali-tse-mozhe-buti-pershiy-takiy-dovgiy-format-pripinennya-vognyu-zelenskiy-pro-svyatkove-peremirya</link>
+<description>На нараді з послами президент сказав, що Трамп подав усі сигнали щодо ймовірної тиші у три етапи. На початку січня Київ планує говорити з країнами Близького Сходу про повернення українців і сподівається на обмін «всіх на всіх». Джерело: Еспресо.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Tue, 22 Dec 2026 21:09:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261222-4</guid>
+</item>
+<item>
+<title>Зеленський і Трамп обговорили перемир’я на свята, обмін полоненими та ППО</title>
+<link>https://zn.ua/ukr/POLITICS/poloneni-ppo-peremirja-zelenskij-perehovoriv-z-trampom.html</link>
+<description>Президенти поговорили телефоном 22 грудня. Зеленський розраховує найближчим часом повернути ще 700 українців і отримати перехоплювачі для ППО, але їхньої кількості не назвав. Джерело: ZN.UA.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Tue, 22 Dec 2026 17:19:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261222-5</guid>
+</item>
 <item>
 <title>Кремль розраховує на новий раунд переговорів РФ, США та України після Нового року</title>
 <link>https://tass.com/politics/2239641</link>
@@ -76,6 +92,22 @@
 
 <!-- Харків -->
 <item>
+<title>Безплатну ковзанку біля «Металіста» планують відкрити 25 грудня</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/22/bezplatna-ta-iz-zahistom-vid-fpv-koli-zapratsyuye-vidkrita-kovzanka-u-harkovi/</link>
+<description>Каток поруч зі станцією метро працюватиме щодня, точний графік оголосять згодом. Прийти можна зі своїми ковзанами, а для прокату придбали 150 пар, які ще мають завезти. Джерело: Об’єктив.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 18:31:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-3</guid>
+</item>
+<item>
+<title>Автобуси з Височанської громади до Харкова стали безкоштовними</title>
+<link>https://www.sq.com.ua/ukr/novini/22.12.2026/u-peredmisti-xarkova-zaprovadili-bezkostovnii-proyizd-avtobusami-spisok-marsrutiv</link>
+<description>З 21 грудня не треба платити на маршрутах №1155, 1187 і 1605 до метро «Левада» та №1608, 1624 і 1182 до «Холодної гори». Посадка й висадка лише на визначених тарифних зупинках. Джерело: Status Quo.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 17:46:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-4</guid>
+</item>
+<item>
 <title>Трамваї та тролейбуси Харкова 22 грудня курсують з обмеженнями</title>
 <link>https://gwaramedia.com/u-harkovi-obmezhili-ruh-elektrotransportu-cherez-pereboyi-zi-svitlom/</link>
 <description>Через перебої зі світлом не працюють тролейбуси №20, 24, 34 та 56, ще кілька маршрутів скорочено. Перед поїздкою перевірте актуальну схему. Джерело: Gwara Media з посиланням на міськраду.</description>
@@ -117,6 +149,38 @@
 </item>
 
 <!-- Apple -->
+<item>
+<title>Apple випустила оновлені перші бети iOS 27.4 та інших систем</title>
+<link>https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/</link>
+<description>Розробники отримали виправлені збірки перших бета-версій. Серед новинок iOS 27.4 – пошук за зображенням у Safari та зміни голосу Siri. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Tue, 22 Dec 2026 20:49:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261222-3</guid>
+</item>
+<item>
+<title>Apple на вимогу Південної Кореї повідомила про порушення в App Store на своєму сайті</title>
+<link>https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/</link>
+<description>Повідомлення з описом порушень з’явилося на корейському сайті компанії. Сама Apple із висновками регулятора не погоджується. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Tue, 22 Dec 2026 16:31:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261222-4</guid>
+</item>
+<item>
+<title>Apple тестує зворотний порядок знімків у «Фото»</title>
+<link>https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/</link>
+<description>В iOS 27.3 знайшли приховане налаштування, з яким найновіші знімки опиняються внизу медіатеки, а поруч з’являється новий ряд кнопок-фільтрів. Чи вийде функція для всіх, невідомо. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Tue, 22 Dec 2026 14:18:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261222-5</guid>
+</item>
+<item>
+<title>iPhone 18 може отримати простішу пласку скляну спинку</title>
+<link>https://www.macrumors.com/2026/12/21/iphone-18-to-drop-sculpted-glass-back/</link>
+<description>За словами інсайдера, у базовій моделі Apple відмовиться від фігурного скла, як в iPhone 17, щоб здешевити виробництво. Чутка. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Mon, 21 Dec 2026 17:15:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261221-3</guid>
+</item>
 <item>
 <title>[Чутки] 18 новинок Apple, на які чекають у 2027 році</title>
 <link>https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/</link>
@@ -176,6 +240,38 @@
 
 <!-- Технології -->
 <item>
+<title>Linux тепер можна встановити на MacBook Neo та Mac із чипами M6</title>
+<link>https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/</link>
+<description>Публічна бета Aurora Silicon ставить Linux поруч із macOS без віртуальної машини. Підтримуються комп’ютери з чипами від M1 до M6. Джерело: MacRumors.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 17:15:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-1</guid>
+</item>
+<item>
+<title>На Meta подали до суду: її помічник Muse нібито читав повідомлення Signal</title>
+<link>https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app</link>
+<description>Позивач із Каліфорнії стверджує, що AI-агент отримував текст зашифрованих чатів через push-сповіщення Android. Це твердження з позову, суд їх ще не оцінював. Джерело: Bloomberg Law.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-2</guid>
+</item>
+<item>
+<title>Браузер Arc для Mac і Windows припиняє роботу</title>
+<link>https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/</link>
+<description>The Browser Company закриває настільний Arc 22 грудня, щоб зосередитися на AI-браузері Dia. Arc Search для iPhone працюватиме далі. Джерело: MacRumors.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 11:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-3</guid>
+</item>
+<item>
+<title>Конгрес США схвалив обмеження на експорт AI-чипів, рішення за Трампом</title>
+<link>https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html</link>
+<description>Після Сенату пакет підтримала Палата представників: 331 голос «за», жодного «проти». Він обмежує постачання передових чипів до Китаю, Ірану, Куби та КНДР. Джерело: CNBC.</description>
+<category>Технології</category>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261221-3</guid>
+</item>
+<item>
 <title>Голова Microsoft: AI-кібератаки стануть постійною статтею витрат на захист</title>
 <link>https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html</link>
 <description>Сатья Наделла попередив, що атаки із застосуванням AI змусять компанії постійно витрачати більше на безпеку. Джерело: CNBC.</description>
@@ -225,6 +321,38 @@
 </item>
 
 <!-- SEO та веброзробка -->
+<item>
+<title>У Google Search Console знайшли неанонсований MCP-сервер</title>
+<link>https://seroundtable.com/google-search-console-mcp-42834.html</link>
+<description>За словами SEO-фахівців, він віддає кліки, покази, CTR і позиції, а також дані AI Overviews та AI Mode за днями й сторінками, але не за запитами. Google про запуск офіційно не повідомляв. Джерело: Search Engine Roundtable.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Tue, 22 Dec 2026 20:40:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261222-1</guid>
+</item>
+<item>
+<title>Власники сайтів скаржаться на різке падіння трафіку після оновлень Google</title>
+<link>https://www.seroundtable.com/google-search-holiday-update-hits-42813.html</link>
+<description>Після листопадового й грудневого core update та спам-оновлення у соцмережах побільшало скарг. Автори дописів часто пов’язують втрати з масовим AI-контентом і слабкими сторінками, але це їхні спостереження, а не пояснення Google. Джерело: Search Engine Roundtable.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Tue, 22 Dec 2026 14:41:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261222-2</guid>
+</item>
+<item>
+<title>WSJ: Google тестує нові формати реклами у відповідях AI</title>
+<link>https://seroundtable.com/google-new-ad-formats-in-ai-search-42818.html</link>
+<description>Перевіряють розміщення оголошень усередині відповіді, каруселі товарів і рекламний блок, де Gemini пояснює, чому товар підходить до запиту. Мета – підвищити клікабельність в AI Overviews та AI Mode. Інсайд. Джерело: Search Engine Roundtable з посиланням на WSJ.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Tue, 22 Dec 2026 14:31:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261222-3</guid>
+</item>
+<item>
+<title>JFrog знайшла понад 8000 шкідливих навичок для AI-агентів</title>
+<link>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</link>
+<description>Зловмисники штучно піднімали їх у каталозі skills.sh, а навички встановлювали на Windows програму для крадіжки даних. Перед установленням варто перевіряти автора й код. Джерело: JFrog.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">web-20261221-1</guid>
+</item>
 <item>
 <title>Google завершив грудневе оновлення ядра пошуку</title>
 <link>https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/</link>
@@ -299,6 +427,38 @@
 </item>
 
 <!-- AI -->
+<item>
+<title>Reflection AI відкрила Beam 2.0 Base лише для схвалених користувачів</title>
+<link>https://aiweekly.co/alerts/reflection-ai-gates-839b-beam-20-base-behind-access-program</link>
+<description>Модель на 839 млрд параметрів доступна через програму довіреного доступу, хоча Beam 1.0 мала відкриту ліцензію. Донавчену версію обіцяють відкрити на початку 2027 року. Джерело: AI Weekly.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-2</guid>
+</item>
+<item>
+<title>Експеримент: AI-агенти впоралися з 52% повсякденних робочих завдань</title>
+<link>https://github.com/emollick/onet-tasks</link>
+<description>Агенти на Claude Opus 5.6 виконували 10 643 комп’ютерні завдання з бази O*NET. Серед складних завдань без доопрацювання обійшлися лише 11%. Результати оцінювали інші AI-агенти, люди їх не перевіряли. Джерело: репозиторій Ітана Молліка на GitHub.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-3</guid>
+</item>
+<item>
+<title>AI-помічники Meta Muse навчилися узгоджувати плани між друзями</title>
+<link>https://www.macrumors.com/2026/12/21/meta-muse-network/</link>
+<description>Meta запустила Muse Network: помічники двох пов’язаних користувачів можуть домовлятися про спільні плани напряму. Джерело: MacRumors.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 02:43:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-4</guid>
+</item>
+<item>
+<title>Google випустила мобільний застосунок Antigravity для керування AI-агентами</title>
+<link>https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe</link>
+<description>З Android та iPhone можна переглядати зміни в коді, схвалювати команди й отримувати сповіщення, коли агент завершив роботу або застряг. У ЄЕЗ, Великій Британії та Швейцарії застосунок недоступний, причин не названо. Джерело: The Next Web.</description>
+<category>AI</category>
+<pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261221-3</guid>
+</item>
 <item>
 <title>OpenAI представила GPT-6.2 Cyber для пошуку вразливостей</title>
 <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
