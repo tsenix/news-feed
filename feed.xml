@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Мої новини: Україна, Apple, технології, SEO та веб, AI</title>
+<title>TSENIX: новини</title>
 <link>https://github.com/tsenix/news-feed</link>
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Добірка новин за п’ятьма темами. Оновлюється двічі на день.</description>
