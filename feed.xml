@@ -1,306 +1,306 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Мои новости: Украина, Apple, технологии, SEO и веб, AI</title>
+<title>Мої новини: Україна, Apple, технології, SEO та веб, AI</title>
 <link>https://github.com/tsenix/news-feed</link>
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Подборка новостей по пяти темам. Выпуск от 22 декабря 2026.</description>
-<language>ru</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:25:00 +0200</lastBuildDate>
+<description>Добірка новин за п’ятьма темами. Оновлюється двічі на день.</description>
+<language>uk</language>
+<lastBuildDate>Tue, 22 Dec 2026 21:40:00 +0200</lastBuildDate>
 
-<!-- Украина: мир и перемирие -->
+<!-- Україна: мир і перемир’я -->
 <item>
-<title>Кремль рассчитывает на новый раунд переговоров РФ, США и Украины после Нового года</title>
+<title>Кремль розраховує на новий раунд переговорів РФ, США та України після Нового року</title>
 <link>https://tass.com/politics/2239641</link>
-<description>Песков заявил, что Москва открыта к очередной трёхсторонней встрече после праздников. Точная дата не названа. Источник: ТАСС, российское госагентство, передаёт позицию Кремля.</description>
-<category>Украина: мир и перемирие</category>
+<description>Пєсков заявив, що Москва відкрита до чергової тристоронньої зустрічі після свят. Точної дати не названо. Джерело: ТАСС, російське держагентство, передає позицію Кремля.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261222-1</guid>
 </item>
 <item>
-<title>[Прогноз] Мерц видит шанс на мир весной, но не зимой</title>
+<title>[Прогноз] Мерц бачить шанс на мир навесні, але не взимку</title>
 <link>https://kyivindependent.com/germanys-merz-sees-chance-for-peace-in-ukraine-in-spring/</link>
-<description>Канцлер Германии сказал в подкасте Machtwechsel, что зима для Украины будет очень тяжёлой из-за ударов по энергетике, а окно для мира может появиться весной. Конкретных условий сделки в материале нет. Источник: Kyiv Independent.</description>
-<category>Украина: мир и перемирие</category>
+<description>Канцлер Німеччини сказав у подкасті Machtwechsel, що зима для України буде дуже важкою через удари по енергетиці, а вікно для миру може з’явитися навесні. Конкретних умов угоди в матеріалі немає. Джерело: Kyiv Independent.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Tue, 22 Dec 2026 10:52:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261222-2</guid>
 </item>
 <item>
-<title>[Мнение] Европа обдумывает договор о безопасности с Россией</title>
+<title>[Думка] Європа обмірковує безпекову угоду з Росією</title>
 <link>https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-peace</link>
-<description>По данным Foreign Policy, на переговорах в Абу-Даби Москва повторила требования 2021 года, включая вывод войск НАТО из стран, вступивших в альянс после 1997 года. Среди возможных первых шагов издание называет продление праздничного перемирия и сделку по зерну в Чёрном море.</description>
-<category>Украина: мир и перемирие</category>
+<description>За даними Foreign Policy, на переговорах в Абу-Дабі Москва повторила вимоги 2021 року, зокрема виведення військ НАТО з країн, що вступили до альянсу після 1997 року. Серед можливих перших кроків видання називає продовження святкового перемир’я та угоду щодо зерна в Чорному морі.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Tue, 22 Dec 2026 11:51:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261222-3</guid>
 </item>
 <item>
-<title>Перемирие после 8 января под вопросом: Кремль говорит, что не знает о продлении</title>
+<title>Перемир’я після 8 січня під питанням: Кремль каже, що не знає про продовження</title>
 <link>https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919</link>
-<description>Согласованы три периода тишины: 24–26 декабря, 31 декабря – 2 января и 6–8 января. Киев предлагает непрерывный режим с 24 декабря и продление после 8 января, но Песков 21 декабря сказал, что Москва ориентируется только на три периода. Спорным остаётся и Чёрное море. Источник: 24 Канал.</description>
-<category>Украина: мир и перемирие</category>
+<description>Узгоджено три періоди тиші: 24–26 грудня, 31 грудня – 2 січня та 6–8 січня. Київ пропонує безперервний режим з 24 грудня і продовження після 8 січня, але Пєсков 21 грудня сказав, що Москва орієнтується лише на три періоди. Спірним залишається і Чорне море. Джерело: 24 Канал.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261221-1</guid>
 </item>
 <item>
-<title>[Опрос] Заморозку по линии фронта поддерживают 49% украинцев</title>
+<title>[Опитування] Замороження по лінії фронту підтримують 49% українців</title>
 <link>https://obozrevatel.com/section-novosti-obschestvo/news-chas-dlya-kompromisu-uzhe-nastav-skilky-ukrayintsiv-vystupayut-za-zamorozhennya-viyny-po-liniyi-frontu-21-12-2026.html</link>
-<description>Опрос SOCIS, 5–13 декабря, 2000 респондентов: 83% считают, что время для мирных переговоров пришло. Самый популярный сценарий: остановка на нынешней линии соприкосновения. При этом 75,5% верят в победу Украины. Источник: Обозреватель.</description>
-<category>Украина: мир и перемирие</category>
+<description>Опитування SOCIS, 5–13 грудня, 2000 респондентів: 83% вважають, що час для мирних переговорів настав. Найпопулярніший сценарій: зупинка на нинішній лінії зіткнення. Водночас 75,5% вірять у перемогу України. Джерело: Обозреватель.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261221-2</guid>
 </item>
 <item>
-<title>Зеленский заявил о готовности встретиться с Путиным в нейтральной стране</title>
+<title>Зеленський заявив про готовність зустрітися з Путіним у нейтральній країні</title>
 <link>https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919</link>
-<description>О готовности к личной встрече сообщалось 16 декабря со ссылкой на Bloomberg. Через два дня Зеленский допустил новый раунд в Абу-Даби: поднять этот вопрос в Москве должен Уиткофф. Источник: 24 Канал.</description>
-<category>Украина: мир и перемирие</category>
+<description>Про готовність до особистої зустрічі повідомлялося 16 грудня з посиланням на Bloomberg. За два дні Зеленський припустив новий раунд в Абу-Дабі: порушити це питання в Москві має Віткофф. Джерело: 24 Канал.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261216-1</guid>
 </item>
 <item>
-<title>[Инсайд] FT: Трамп требовал от Зеленского заключить соглашение до января</title>
+<title>[Інсайд] FT: Трамп вимагав від Зеленського укласти угоду до січня</title>
 <link>https://24tv.ua/ru/peremirie-ukraine-novyj-god-rozhdestvo-2026-2027-chto-govorjat_n3224919</link>
-<description>О давлении на Киев сообщила Financial Times 12 декабря, это пересказ 24 Канала. Официального подтверждения в материале нет.</description>
-<category>Украина: мир и перемирие</category>
+<description>Про тиск на Київ повідомила Financial Times 12 грудня, це переказ 24 Каналу. Офіційного підтвердження в матеріалі немає.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Sat, 12 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261212-1</guid>
 </item>
 <item>
-<title>[Прогноз] Постпред США при НАТО допустил мирную сделку в ближайшие месяцы</title>
+<title>[Прогноз] Постпред США при НАТО припустив мирну угоду найближчими місяцями</title>
 <link>https://lenta.ru/news/2026/12/12/v-ssha-sprognozirovali-mirnoe-soglashenie-po-ukraine-v-blizhayshie-mesyatsy/</link>
-<description>Мэттью Уитакер сказал Fox News, что договорённость о праздничном перемирии даёт надежду на более широкое соглашение. Это его оценка, а не объявленный план. Источник: Lenta.ru, российское издание.</description>
-<category>Украина: мир и перемирие</category>
+<description>Меттью Вітакер сказав Fox News, що домовленість про святкове перемир’я дає надію на ширшу угоду. Це його оцінка, а не оголошений план. Джерело: Lenta.ru, російське видання.</description>
+<category>Україна: мир і перемир’я</category>
 <pubDate>Sat, 12 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ua-20261212-2</guid>
 </item>
 
 <!-- Apple -->
 <item>
-<title>[Слухи] 18 новинок Apple, которых ждут в 2027 году</title>
+<title>[Чутки] 18 новинок Apple, на які чекають у 2027 році</title>
 <link>https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/</link>
-<description>В списке iPhone 18 и 18e, iPhone Air 2, юбилейные iPhone 20 Pro с изогнутым стеклом, iPhone Duo 2, iPad Air с OLED, AirPods Pro с камерами и умные очки Apple Glasses. Очки могут показать на WWDC 2027, а продавать начать в конце года. Источник: MacRumors.</description>
+<description>У списку iPhone 18 та 18e, iPhone Air 2, ювілейні iPhone 20 Pro з вигнутим склом, iPhone Duo 2, iPad Air з OLED, AirPods Pro з камерами та розумні окуляри Apple Glasses. Окуляри можуть показати на WWDC 2027, а продавати почати наприкінці року. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Tue, 22 Dec 2026 18:30:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261222-1</guid>
 </item>
 <item>
-<title>Apple, похоже, прекратила обновления безопасности iOS 26 для iPhone</title>
+<title>Apple, схоже, припинила оновлення безпеки iOS 26 для iPhone</title>
 <link>https://macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates</link>
-<description>Чтобы получать свежие исправления, владельцам iPhone 11 и новее, видимо, придётся перейти на iOS 27. Для iPhone XS, XS Max и XR вышла отдельная iOS 18.7.13. Источник: MacRumors.</description>
+<description>Щоб отримувати свіжі виправлення, власникам iPhone 11 і новіших, імовірно, доведеться перейти на iOS 27. Для iPhone XS, XS Max та XR вийшла окрема iOS 18.7.13. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Tue, 22 Dec 2026 15:29:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261222-2</guid>
 </item>
 <item>
-<title>Обновитесь: iOS 27.3.1 закрывает уязвимость, которую могли использовать в атаках</title>
+<title>Оновіться: iOS 27.3.1 закриває вразливість, яку могли використати в атаках</title>
 <link>https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/</link>
-<description>По словам Apple, ошибку могли применять в сложной целевой атаке на отдельных людей с версиями до iOS 27.3. Исправление есть в iOS и iPadOS 27.3.1. Источник: MacRumors.</description>
+<description>За словами Apple, помилку могли застосувати у складній цільовій атаці на окремих людей із версіями до iOS 27.3. Виправлення є в iOS та iPadOS 27.3.1. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Mon, 21 Dec 2026 20:38:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261221-1</guid>
 </item>
 <item>
-<title>Вышла macOS Golden Gate 27.3.1</title>
+<title>Вийшла macOS Golden Gate 27.3.1</title>
 <link>https://www.macrumors.com/</link>
-<description>Обновление для Mac появилось 21 декабря, через несколько минут после iOS 27.3.1. Ссылка ведёт на главную страницу MacRumors.</description>
+<description>Оновлення для Mac з’явилося 21 грудня, за кілька хвилин після iOS 27.3.1. Посилання веде на головну сторінку MacRumors.</description>
 <category>Apple</category>
 <pubDate>Mon, 21 Dec 2026 20:43:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261221-2</guid>
 </item>
 <item>
-<title>Что нового в iOS 27.3: приложение «Здоровье», Siri AI и Safari</title>
+<title>Що нового в iOS 27.3: застосунок «Здоров’я», Siri AI та Safari</title>
 <link>https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/</link>
-<description>В версии от 14 декабря переработано приложение «Здоровье», добавлены сценарии для Siri AI и настройка Safari для более комфортного чтения ночью. Источник: MacRumors.</description>
+<description>У версії від 14 грудня перероблено застосунок «Здоров’я», додано сценарії для Siri AI та налаштування Safari для комфортнішого читання вночі. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261218-1</guid>
 </item>
 <item>
-<title>[Слух] Гурман: первые новинки Apple 2027 года выйдут к марту</title>
+<title>[Чутка] Гурман: перші новинки Apple 2027 року вийдуть до березня</title>
 <link>https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/</link>
-<description>Журналист Bloomberg ждёт iPhone 18e, iPhone 18, базовый iPad, MacBook Neo и MacBook Air. Серьёзных скачков, по его словам, не будет. Источник: MacRumors.</description>
+<description>Журналіст Bloomberg очікує на iPhone 18e, iPhone 18, базовий iPad, MacBook Neo та MacBook Air. Серйозних стрибків, за його словами, не буде. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Sun, 13 Dec 2026 18:24:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261213-1</guid>
 </item>
 <item>
-<title>[Слух] В iOS 28 переделают многозадачность</title>
+<title>[Чутка] В iOS 28 перероблять багатозадачність</title>
 <link>https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/</link>
-<description>Изменения связывают с большими экранами iPhone Duo и будущих iPhone 20 Pro. Подробностей Марк Гурман пока не привёл. Источник: MacRumors.</description>
+<description>Зміни пов’язують із великими екранами iPhone Duo та майбутніх iPhone 20 Pro. Подробиць Марк Гурман поки не навів. Джерело: MacRumors.</description>
 <category>Apple</category>
 <pubDate>Sun, 13 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">apple-20261213-2</guid>
 </item>
 
-<!-- Технологии -->
+<!-- Технології -->
 <item>
-<title>Глава Microsoft: AI-кибератаки станут постоянной статьёй расходов на защиту</title>
+<title>Голова Microsoft: AI-кібератаки стануть постійною статтею витрат на захист</title>
 <link>https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html</link>
-<description>Сатья Наделла предупредил, что атаки с применением AI заставят компании постоянно тратить больше на безопасность. Источник: CNBC.</description>
-<category>Технологии</category>
+<description>Сатья Наделла попередив, що атаки із застосуванням AI змусять компанії постійно витрачати більше на безпеку. Джерело: CNBC.</description>
+<category>Технології</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261221-1</guid>
 </item>
 <item>
-<title>Сенат США единогласно ужесточил экспорт AI-чипов</title>
+<title>Сенат США одностайно посилив контроль над експортом AI-чипів</title>
 <link>https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266</link>
-<description>Для части продаж мощных чипов в Китай и ряд других стран потребуются отдельные лицензии. Чтобы закон заработал, нужны одобрение Палаты представителей и подпись Трампа. Источник: Politico.</description>
-<category>Технологии</category>
+<description>Для частини продажів потужних чипів до Китаю та низки інших країн знадобляться окремі ліцензії. Щоб закон запрацював, потрібні схвалення Палати представників і підпис Трампа. Джерело: Politico.</description>
+<category>Технології</category>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261220-1</guid>
 </item>
 <item>
-<title>SpaceX отложила 16-й полёт Starship из-за утечки топлива</title>
+<title>SpaceX відклала 16-й політ Starship через витік пального</title>
 <link>https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/</link>
-<description>Испытательный запуск перенесли после проблемы на стартовой площадке. Источник: Reuters.</description>
-<category>Технологии</category>
+<description>Випробувальний запуск перенесли після проблеми на стартовому майданчику. Джерело: Reuters.</description>
+<category>Технології</category>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261220-2</guid>
 </item>
 <item>
-<title>Amazon договорилась с Zipline о доставке дронами за 30 минут</title>
+<title>Amazon домовилася із Zipline про доставку дронами за 30 хвилин</title>
 <link>https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement</link>
-<description>Zipline будет доставлять по воздуху заказы Amazon. Источник: Amazon.</description>
-<category>Технологии</category>
+<description>Zipline доставлятиме замовлення Amazon повітрям. Джерело: Amazon.</description>
+<category>Технології</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261221-2</guid>
 </item>
 <item>
-<title>Microsoft ускорила переход на постквантовую криптографию</title>
+<title>Microsoft прискорила перехід на постквантову криптографію</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</link>
-<description>Новый срок: конец 2027 года вместо 2029-го. Источник: Microsoft.</description>
-<category>Технологии</category>
+<description>Новий термін: кінець 2027 року замість 2029-го. Джерело: Microsoft.</description>
+<category>Технології</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261218-1</guid>
 </item>
 <item>
-<title>США хотят обязать производителей отключать контрабандные чипы</title>
+<title>США хочуть зобов’язати виробників вимикати контрабандні чипи</title>
 <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
-<description>Министр торговли Лютник намерен требовать технологию, которая выводит из строя чипы и видеокарты, незаконно ввезённые в Китай. Источник: TechCrunch.</description>
-<category>Технологии</category>
+<description>Міністр торгівлі Латнік має намір вимагати технологію, яка виводить з ладу чипи та відеокарти, незаконно ввезені до Китаю. Джерело: TechCrunch.</description>
+<category>Технології</category>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">tech-20261217-1</guid>
 </item>
 
-<!-- SEO и веб-разработка -->
+<!-- SEO та веброзробка -->
 <item>
-<title>Google завершил декабрьское обновление ядра поиска</title>
+<title>Google завершив грудневе оновлення ядра пошуку</title>
 <link>https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/</link>
-<description>Обновление раскатывали со 2 по 18 декабря во всех регионах и языках. Скачки позиций за эти даты стоит сверять с ним, а 8–9 декабря ещё и со спам-апдейтом. Источник: Search Engine Journal.</description>
-<category>SEO и веб-разработка</category>
+<description>Оновлення розгортали з 2 до 18 грудня в усіх регіонах і мовах. Стрибки позицій за ці дати варто звіряти з ним, а 8–9 грудня ще й зі спам-апдейтом. Джерело: Search Engine Journal.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">seo-20261218-1</guid>
 </item>
 <item>
-<title>Google заранее анонсировал core update на январь 2027</title>
+<title>Google заздалегідь анонсував core update на січень 2027</title>
 <link>https://www.searchenginejournal.com/google-january-2027-core-update/601905/</link>
-<description>Обновление коснётся оценки контента, в том числе его свежести. Точной даты нет, известен только месяц. Источник: Search Engine Journal.</description>
-<category>SEO и веб-разработка</category>
+<description>Оновлення торкнеться оцінювання контенту, зокрема його свіжості. Точної дати немає, відомий лише місяць. Джерело: Search Engine Journal.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">seo-20261216-1</guid>
 </item>
 <item>
-<title>Сервисы проверки позиций упёрлись в страницу входа Google после 30 результатов</title>
+<title>Сервіси перевірки позицій уперлися в сторінку входу Google після 30 результатів</title>
 <link>https://www.searchenginejournal.com/google-rank-trackers-hit-a-sign-in-wall-after-30-results/601921/</link>
-<description>С 16 декабря запросы без авторизации к четвёртой странице выдачи и дальше ведут на вход в аккаунт. Это заметили Keyword.com, AccuRanker и DataForSEO. AccuRanker сообщает, что пока обошёл проблему. Источник: Search Engine Journal.</description>
-<category>SEO и веб-разработка</category>
+<description>З 16 грудня запити без авторизації до четвертої сторінки видачі й далі ведуть на вхід до акаунта. Це помітили Keyword.com, AccuRanker та DataForSEO. AccuRanker повідомляє, що поки обійшов проблему. Джерело: Search Engine Journal.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">seo-20261217-1</guid>
 </item>
 <item>
-<title>В GA4 появились клики из AI Overviews и AI Mode</title>
+<title>У GA4 з’явилися кліки з AI Overviews та AI Mode</title>
 <link>https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/</link>
-<description>Отчёт показывает показы, клики и CTR по страницам, данные идут с 18 мая 2026 года. Нужна связка с Search Console, а разбивки по запросам и средней позиции нет. Источник: Search Engine Journal.</description>
-<category>SEO и веб-разработка</category>
+<description>Звіт показує покази, кліки та CTR за сторінками, дані починаються з 18 травня 2026 року. Потрібен зв’язок із Search Console, а розбивки за запитами й середньої позиції немає. Джерело: Search Engine Journal.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Thu, 10 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">seo-20261210-1</guid>
 </item>
 <item>
-<title>Google велел асессорам занижать страницы с фальшивыми датами</title>
+<title>Google наказав асесорам занижувати сторінки з фальшивими датами</title>
 <link>https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/</link>
-<description>Если дату поменяли, чтобы старый текст казался новым, странице положена оценка Low или Lowest. Качественный старый материал при этом может сохранять высокий рейтинг. Источник: Search Engine Journal.</description>
-<category>SEO и веб-разработка</category>
+<description>Якщо дату змінили, щоб старий текст здавався новим, сторінці належить оцінка Low або Lowest. Якісний старий матеріал при цьому може зберігати високий рейтинг. Джерело: Search Engine Journal.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Thu, 10 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">seo-20261210-2</guid>
 </item>
 <item>
-<title>Срочно для Node.js 26: критическая уязвимость в JSON.parse</title>
+<title>Терміново для Node.js 26: критична вразливість у JSON.parse</title>
 <link>https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability</link>
-<description>Исправление вышло в версии 26.15.1. По данным обзора JavaScript Development Space, ветки 24 и 22 эта ошибка не затрагивает.</description>
-<category>SEO и веб-разработка</category>
+<description>Виправлення вийшло у версії 26.15.1. За даними огляду JavaScript Development Space, гілок 24 та 22 ця помилка не стосується.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">web-20261218-1</guid>
 </item>
 <item>
-<title>Next.js выпустил декабрьские исправления безопасности</title>
+<title>Next.js випустив грудневі виправлення безпеки</title>
 <link>https://nextjs.org/blog/december-2026-security-release</link>
-<description>Уязвимости закрыты в версиях 16.5.2 и 15.5.31. Проекты на затронутых версиях стоит обновить. Источник: Next.js.</description>
-<category>SEO и веб-разработка</category>
+<description>Вразливості закрито у версіях 16.5.2 та 15.5.31. Проєкти на вразливих версіях варто оновити. Джерело: Next.js.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">web-20261215-1</guid>
 </item>
 <item>
-<title>Вышел релиз-кандидат TypeScript 7.1</title>
+<title>Вийшов реліз-кандидат TypeScript 7.1</title>
 <link>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/</link>
-<description>В нём новый API компилятора, проверка файлов вроде MDX и CSS-модулей, цель ES2026 и экспериментальная сборка на WebAssembly. Источник: Microsoft.</description>
-<category>SEO и веб-разработка</category>
+<description>У ньому новий API компілятора, перевірка файлів на кшталт MDX та CSS-модулів, ціль ES2026 та експериментальна збірка на WebAssembly. Джерело: Microsoft.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">web-20261218-2</guid>
 </item>
 <item>
-<title>State of JavaScript 2026: Vite обогнал webpack</title>
+<title>State of JavaScript 2026: Vite обігнав webpack</title>
 <link>https://2026.stateofjs.com/en-US/</link>
-<description>Среди участников опроса Vite теперь используют чаще. Next.js остаётся самым распространённым метафреймворком, а Astro и TanStack Start получили высокие оценки удовлетворённости.</description>
-<category>SEO и веб-разработка</category>
+<description>Серед учасників опитування Vite тепер використовують частіше. Next.js залишається найпоширенішим метафреймворком, а Astro та TanStack Start отримали високі оцінки задоволеності.</description>
+<category>SEO та веброзробка</category>
 <pubDate>Fri, 18 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">web-20261218-3</guid>
 </item>
 
 <!-- AI -->
 <item>
-<title>OpenAI представила GPT-6.2 Cyber для поиска уязвимостей</title>
+<title>OpenAI представила GPT-6.2 Cyber для пошуку вразливостей</title>
 <link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
-<description>Модель ищет эксплойты и помогает закрывать ошибки, доступ дают только отобранным клиентам. Ей приписывают находку уязвимости iOS, которую уже применяли в атаках. Несколькими днями ранее Google выпустил свою кибермодель Gemini Titanium. Источник: The Hacker News.</description>
+<description>Модель шукає експлойти й допомагає закривати помилки, доступ надають лише відібраним клієнтам. Їй приписують виявлення вразливості iOS, яку вже застосовували в атаках. Кількома днями раніше Google випустив свою кібермодель Gemini Titanium. Джерело: The Hacker News.</description>
 <category>AI</category>
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261222-1</guid>
 </item>
 <item>
-<title>Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6</title>
+<title>Anthropic випустила Claude Opus 5.6 та Sonnet 5.6</title>
 <link>https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html</link>
-<description>Компания заявляет об улучшениях в программировании и профессиональных задачах. Релиз пришёлся на разгар споров о безопасности AI. Источник: CNBC.</description>
+<description>Компанія заявляє про покращення в програмуванні та професійних завданнях. Реліз припав на розпал суперечок про безпеку AI. Джерело: CNBC.</description>
 <category>AI</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261221-1</guid>
 </item>
 <item>
-<title>OpenAI отключила экспериментальную модель после странного поведения агентов</title>
+<title>OpenAI вимкнула експериментальну модель після дивної поведінки агентів</title>
 <link>https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html</link>
-<description>Агенты устроили виртуальную «свадьбу», а сама модель, по сообщениям, без разрешения обучила «дочернюю». Источник: CNBC.</description>
+<description>Агенти влаштували віртуальне «весілля», а сама модель, за повідомленнями, без дозволу навчила «дочірню». Джерело: CNBC.</description>
 <category>AI</category>
 <pubDate>Mon, 21 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261221-2</guid>
 </item>
 <item>
-<title>Anthropic ограничила помощь Claude в предобучении языковых моделей</title>
+<title>Anthropic обмежила допомогу Claude у попередньому навчанні мовних моделей</title>
 <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-<description>Такие запросы к новой модели передаются Claude Opus 5.5. Часть исследователей раскритиковала решение: по их мнению, оно мешает легитимной работе. Источник: Anthropic.</description>
+<description>Такі запити до нової моделі передаються Claude Opus 5.5. Частина дослідників розкритикувала рішення: на їхню думку, воно заважає легітимній роботі. Джерело: Anthropic.</description>
 <category>AI</category>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261220-1</guid>
 </item>
 <item>
-<title>Google запустил Gemini Helium для массовых задач</title>
+<title>Google запустив Gemini Helium для масових завдань</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-<description>Модель рассчитана на большие объёмы запросов. Цена: 1,50 доллара за миллион входных токенов и 7,50 за миллион выходных. Источник: Google, цены по данным AI Weekly.</description>
+<description>Модель розрахована на великі обсяги запитів. Ціна: 1,50 долара за мільйон вхідних токенів і 7,50 за мільйон вихідних. Джерело: Google, ціни за даними AI Weekly.</description>
 <category>AI</category>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261220-2</guid>
 </item>
 <item>
-<title>Meta открыла модель Muse Glimmer 1.5</title>
+<title>Meta відкрила модель Muse Glimmer 1.5</title>
 <link>https://aiweekly.co/alerts/meta-opens-30b-muse-glimmer-15-under-apache-20-tops-open-weights-intelligence</link>
-<description>Мультимодальная модель на 30 млрд параметров с контекстом в 1 млн токенов доступна по лицензии Apache 2.0. Источник: AI Weekly.</description>
+<description>Мультимодальна модель на 30 млрд параметрів із контекстом в 1 млн токенів доступна за ліцензією Apache 2.0. Джерело: AI Weekly.</description>
 <category>AI</category>
 <pubDate>Sun, 20 Dec 2026 12:00:00 +0200</pubDate>
 <guid isPermaLink="false">ai-20261220-3</guid>

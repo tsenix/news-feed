@@ -1,3 +1,3 @@
 # news-feed
 
-RSS-лента новостей: https://tsenix.github.io/news-feed/feed.xml
+RSS-стрічка новин: https://tsenix.github.io/news-feed/feed.xml
