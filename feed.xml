@@ -6,7 +6,7 @@
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Добірка новин за шістьма темами. Оновлюється двічі на день.</description>
 <language>uk</language>
-<lastBuildDate>Tue, 22 Dec 2026 22:05:26 +0200</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 07:47:36 +0200</lastBuildDate>
 
 <!-- Україна: мир і перемир’я -->
 <item>
@@ -92,6 +92,22 @@
 
 <!-- Харків -->
 <item>
+<title>Графіки відключень світла у Харкові та області на 23 грудня</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/22/yak-23-grudnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki</link>
+<description>Погодинні відключення діють для всіх черг протягом доби. Удень без світла будуть, зокрема, підчерги 3.1, 3.2 та 4.2 (9:00–12:30), а також 5.1–6.2 (12:30–16:00); увечері 1.1, 1.2 та 2.2 (16:00–19:30) і 3.1, 4.1 та 4.2 (19:30–23:00). Повний розклад за посиланням, час орієнтовний. Джерело: Об’єктив.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 21:53:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-6</guid>
+</item>
+<item>
+<title>Тролейбуси №2 і №40 у Харкові 23 грудня вдень змінять маршрути</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/22/deyaki-trolejbusi-vden-23-grudnya-ne-hoditimut-u-harkovi</link>
+<description>З 10:00 до 15:00 через ремонт контактної мережі машини без достатнього автономного ходу не їздитимуть вулицею Ахсарова та проспектами Людвіга Свободи і Перемоги. №2 курсуватиме до лікарні швидкої допомоги, а №40 від майдану Конституції до Клочківської. Джерело: Об’єктив.</description>
+<category>Харків</category>
+<pubDate>Tue, 22 Dec 2026 20:17:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261222-5</guid>
+</item>
+<item>
 <title>Безплатну ковзанку біля «Металіста» планують відкрити 25 грудня</title>
 <link>https://www.objectiv.tv/uk/objectively/2026/12/22/bezplatna-ta-iz-zahistom-vid-fpv-koli-zapratsyuye-vidkrita-kovzanka-u-harkovi/</link>
 <description>Каток поруч зі станцією метро працюватиме щодня, точний графік оголосять згодом. Прийти можна зі своїми ковзанами, а для прокату придбали 150 пар, які ще мають завезти. Джерело: Об’єктив.</description>
@@ -149,6 +165,22 @@
 </item>
 
 <!-- Apple -->
+<item>
+<title>Аналіз крові від Apple за 119 доларів: що сподобалося оглядачеві, а що ні</title>
+<link>https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/</link>
+<description>Оглядач MacRumors здав платний тест, який Apple пропонує разом із мережею лабораторій Quest. Перевірка виявила підвищений ліпопротеїн(a), але застосунок, на його думку, погано пояснює результати й не пов’язує їх з іншими даними про здоров’я. Думка. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 00:24:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-1</guid>
+</item>
+<item>
+<title>Things 3 для iPhone, iPad і Mac тепер можна під’єднати до ChatGPT та Claude</title>
+<link>https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/</link>
+<description>У версії 3.26 менеджер завдань отримав підтримку MCP: через локальний сервер на Mac або через Things Cloud. Обидва способи типово вимкнені, а перед увімкненням варто зважити питання приватності. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Tue, 22 Dec 2026 18:00:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261222-6</guid>
+</item>
 <item>
 <title>Apple випустила оновлені перші бети iOS 27.4 та інших систем</title>
 <link>https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/</link>
@@ -240,6 +272,46 @@
 
 <!-- Технології -->
 <item>
+<title>SpaceX уперше повернула обидва ступені Starship за один політ</title>
+<link>https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html</link>
+<description>Під час 16-го випробувального польоту вежа зловила і прискорювач Super Heavy, і сам корабель. Раніше SpaceX не вдавалося зробити це в межах одного запуску. Джерело: CNBC.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-4</guid>
+</item>
+<item>
+<title>Трамп не сказав, чи підпише закон про експорт AI-чипів</title>
+<link>https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170</link>
+<description>На запитання про документ, який Конгрес підтримав одностайно, президент США відповів лише «побачимо». За даними WSJ, він також припустив, що закон може суттєво обвалити акції виробників чипів. Джерело: ABC News.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-5</guid>
+</item>
+<item>
+<title>Ivanti вимкнула хмарний ITSM-сервіс після атаки з використанням AI</title>
+<link>https://gbhackers.com/ivanti-shuts-down-all-itsm-cloud-services/</link>
+<description>Компанія повністю зупинила хмарну платформу для керування IT-послугами, бо зловмисники дісталися облікових даних клієнтів. Повідомляють, що вони зловживали штатними функціями, а не вразливостями нульового дня. Джерело: GBHackers.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-6</guid>
+</item>
+<item>
+<title>Японія планує обмежити доступ з-за кордону до своїх дата-центрів</title>
+<link>https://www.yahoo.com/news/articles/japan-plans-curbs-overseas-access-104933948.html</link>
+<description>Міністерство економіки хоче 2027 року змінити закон про валютні операції та зовнішню торгівлю, щоб контролювати віддалене використання обчислювальних потужностей. Звичайні комерційні сценарії мають отримати виняток. Джерело: Reuters через Yahoo.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-7</guid>
+</item>
+<item>
+<title>Meta перейде на постквантове шифрування до кінця 2027 року</title>
+<link>https://cyberinsider.com/meta-accelerates-post-quantum-cryptography-migration/</link>
+<description>Компанія прискорила перехід і хоче охопити ним усі свої системи. Вона використовуватиме гібридні схеми зі стандартами NIST ML-KEM та ML-DSA. Джерело: CyberInsider.</description>
+<category>Технології</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261222-8</guid>
+</item>
+<item>
 <title>Linux тепер можна встановити на MacBook Neo та Mac із чипами M6</title>
 <link>https://www.macrumors.com/2026/12/22/linux-beta-supports-macbook-neo-and-m6/</link>
 <description>Публічна бета Aurora Silicon ставить Linux поруч із macOS без віртуальної машини. Підтримуються комп’ютери з чипами від M1 до M6. Джерело: MacRumors.</description>
@@ -321,6 +393,22 @@
 </item>
 
 <!-- SEO та веброзробка -->
+<item>
+<title>Шкідлива версія PyMilvus 3.0.6 викрадала ключі розробників</title>
+<link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+<description>Зловмисники скористалися конвеєром випуску пакета й приблизно на пів години виклали в PyPI заражену збірку, націлену на доступи до хмар та AI-інструментів. Її вже прибрали; якщо ви встигли встановити 3.0.6, варто видалити пакет і замінити ключі. Джерело: The Hacker News.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">web-20261222-1</guid>
+</item>
+<item>
+<title>Google прибрала допис про те, що «контракт» між сайтами та пошуковими роботами руйнується</title>
+<link>https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754</link>
+<description>У блозі Google Cloud визнавали, що значно менше людей переходить до першоджерел. Допис також суперечив документації Пошуку щодо користі файлів llms.txt; його копія збереглася у Wayback Machine. Джерело: Search Engine Land.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Mon, 21 Dec 2026 16:44:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261221-1</guid>
+</item>
 <item>
 <title>У Google Search Console знайшли неанонсований MCP-сервер</title>
 <link>https://seroundtable.com/google-search-console-mcp-42834.html</link>
@@ -427,6 +515,30 @@
 </item>
 
 <!-- AI -->
+<item>
+<title>METR: 85% змодельованих атак обійшли монітори AI-агентів Anthropic</title>
+<link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
+<description>Дослідники перевірили системи, що мають блокувати небезпечні дії агентів: 735 із 861 тестової атаки пройшли повз класифікатори. До перевірки людиною доходило не більш як 0,01% дій. Джерело: METR, за викладом AI Weekly.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-5</guid>
+</item>
+<item>
+<title>OpenAI вимагатиме обґрунтування безпеки для внутрішніх AI-досліджень</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<description>Кожне дослідницьке завдання, що запускає моделі, тепер потребує затвердженого обґрунтування безпеки. Дотримання правила контролює система Control Room. Джерело: OpenAI, за викладом AI Weekly.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-6</guid>
+</item>
+<item>
+<title>AI-програміст Devin отримав застосунок для iPhone та iPad</title>
+<link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
+<description>Cognition відкрила застосунок після 85 днів бета-тестування зі списком очікування. Підписка коштує 25,99 або 259,99 долара на місяць. Джерело: TechCrunch.</description>
+<category>AI</category>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261222-7</guid>
+</item>
 <item>
 <title>Reflection AI відкрила Beam 2.0 Base лише для схвалених користувачів</title>
 <link>https://aiweekly.co/alerts/reflection-ai-gates-839b-beam-20-base-behind-access-program</link>
