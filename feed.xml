@@ -6,9 +6,41 @@
 <atom:link href="https://tsenix.github.io/news-feed/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Добірка новин за шістьма темами. Оновлюється двічі на день.</description>
 <language>uk</language>
-<lastBuildDate>Wed, 23 Dec 2026 07:47:36 +0200</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 19:48:08 +0200</lastBuildDate>
 
 <!-- Україна: мир і перемир’я -->
+<item>
+<title>Арахамія оприлюднив графік святкового перемир’я: перший етап стартує 23 грудня о 23:01</title>
+<link>https://censor.net/ua/news/4040229/hrafik-sviatkovoho-peremyria-z-rosiieiu-pershyi-etap-rozpochnetsia-23-hrudnia-o-23-01</link>
+<description>Домовлено про три паузи по 48 годин: із 23 до 25 грудня, із 30 грудня до 1 січня та з 5 до 7 січня, щоразу з 23:01. Розклад уточнили після додаткових консультацій із російською стороною. Джерело: Цензор.НЕТ.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Wed, 23 Dec 2026 17:32:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261223-1</guid>
+</item>
+<item>
+<title>Кремль пообіцяв дотримуватися святкового перемир’я, якщо так само діятиме Київ</title>
+<link>https://cyprus-mail.com/2026/12/23/kremlin-says-russia-will-stick-to-holiday-ceasefire</link>
+<description>Речник Кремля Пєсков сказав це у відповідь на запитання про нічні атаки обох сторін. Перша з трьох 48-годинних пауз має початися пізно ввечері 23 грудня. Це позиція російської влади. Джерело: Reuters, Cyprus Mail.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Wed, 23 Dec 2026 14:03:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261223-2</guid>
+</item>
+<item>
+<title>Після Нового року готують переговори про повернення нових категорій полонених</title>
+<link>https://www.slovoidilo.ua/2026/12/23/novyna/polityka/pislya-novoho-roku-hotuyutsya-peremovyny-pro-povernennya-novyx-katehorij-polonenyx-araxamiya</link>
+<description>Арахамія повідомив про напрацювання після розмов зі США та Росією. До офіційних перемовин долучать переговорну групу й омбудсмана. Джерело: Слово і діло.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Wed, 23 Dec 2026 13:20:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261223-3</guid>
+</item>
+<item>
+<title>Рютте: Україні потрібен тривалий мир, а не короткі перемир’я</title>
+<link>https://censor.net/ua/news/4040214/ukraini-potriben-tryvalyi-myr-a-ne-korotkochasni-peremyria-nastupnyi-krok-za-rosiieiu-riutte</link>
+<description>Генсек НАТО вважає, що наступний крок має зробити Росія. Джерело: Цензор.НЕТ.</description>
+<category>Україна: мир і перемир’я</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ua-20261223-4</guid>
+</item>
 <item>
 <title>Зеленський: святкове припинення вогню може стати першим тривалим</title>
 <link>https://espreso.tv/viyna-z-rosiyeyu-tramp-dav-usi-signali-tse-mozhe-buti-pershiy-takiy-dovgiy-format-pripinennya-vognyu-zelenskiy-pro-svyatkove-peremirya</link>
@@ -92,6 +124,22 @@
 
 <!-- Харків -->
 <item>
+<title>На Харківщині безкоштовно перевезли вже 1,8 млн людей</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/23/na-harkivshhini-bezkoshtovno-vzhe-perevezli-1-8-mln-lyudej-chi-vistachaye-transportu/</link>
+<description>Такі дані про безоплатні перевезення в області наводить видання. У матеріалі також ідеться про те, чи вистачає транспорту. Джерело: Об’єктив.</description>
+<category>Харків</category>
+<pubDate>Wed, 23 Dec 2026 14:47:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261223-1</guid>
+</item>
+<item>
+<title>Комендантська година на новорічні свята: що кажуть у Харківській ОВА</title>
+<link>https://www.objectiv.tv/uk/objectively/2026/12/23/chi-zminitsya-komendantska-godina-na-harkivshhini-na-novorichni-svyata-hova/</link>
+<description>В обласній адміністрації відповіли на запитання, чи зміниться комендантська година на Харківщині у святкові дні. Подробиці варто переглянути до планування новорічної ночі. Джерело: Об’єктив.</description>
+<category>Харків</category>
+<pubDate>Wed, 23 Dec 2026 13:20:00 +0200</pubDate>
+<guid isPermaLink="false">kharkiv-20261223-2</guid>
+</item>
+<item>
 <title>Графіки відключень світла у Харкові та області на 23 грудня</title>
 <link>https://www.objectiv.tv/uk/objectively/2026/12/22/yak-23-grudnya-vimikatimut-svitlo-u-harkovi-j-oblasti-grafiki</link>
 <description>Погодинні відключення діють для всіх черг протягом доби. Удень без світла будуть, зокрема, підчерги 3.1, 3.2 та 4.2 (9:00–12:30), а також 5.1–6.2 (12:30–16:00); увечері 1.1, 1.2 та 2.2 (16:00–19:30) і 3.1, 4.1 та 4.2 (19:30–23:00). Повний розклад за посиланням, час орієнтовний. Джерело: Об’єктив.</description>
@@ -165,6 +213,46 @@
 </item>
 
 <!-- Apple -->
+<item>
+<title>Акаунт Apple у TikTok, імовірно, зламали</title>
+<link>https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/</link>
+<description>Сторінку компанії перейменували, а ім’я @apple опинилося в порожнього стороннього профілю. Нових дописів на сторінці Apple не з’явилося, тож метою міг бути продаж імені. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 19:09:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-2</guid>
+</item>
+<item>
+<title>Apple застерегла від захисних плівок на внутрішньому екрані iPhone Duo</title>
+<link>https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/</link>
+<description>Плівка робить гнучкий дисплей товщим і жорсткішим, тому він може пошкодитися під час складання. Перед закриванням Apple також радить перевіряти, чи не лишилося на екрані дрібних предметів, і берегти шарнір від піску. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 19:00:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-3</guid>
+</item>
+<item>
+<title>Гурман: Apple могла спростити дизайн iPhone 20 Pro через крихке скло</title>
+<link>https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/</link>
+<description>За словами журналіста, скло в ранній версії корпусу могло тріскатися від гвинтів. Тепер між скляними панелями очікують вузьку металеву смужку, а рамки екрана мають стати майже непомітними. Чутка. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 18:27:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-4</guid>
+</item>
+<item>
+<title>За чутками, iPhone 18 отримає 9 ГБ оперативної пам’яті та простіший екран</title>
+<link>https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/</link>
+<description>Інсайдер Instant Digital очікує критики через спрощення, але вірить у високі продажі завдяки ціні. За прогнозом Гурмана, модель вийде до березня 2027 року. Чутка. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 18:11:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-5</guid>
+</item>
+<item>
+<title>Apple просить суд відхилити зустрічний позов OpenAI про комерційні таємниці</title>
+<link>https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/</link>
+<description>Компанія звернулася до судді з клопотанням закрити зустрічні вимоги OpenAI. Джерело: MacRumors.</description>
+<category>Apple</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">apple-20261223-6</guid>
+</item>
 <item>
 <title>Аналіз крові від Apple за 119 доларів: що сподобалося оглядачеві, а що ні</title>
 <link>https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/</link>
@@ -271,6 +359,38 @@
 </item>
 
 <!-- Технології -->
+<item>
+<title>NYT: Nvidia давала SpaceX знижки на чипи та пріоритетний доступ</title>
+<link>https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html</link>
+<description>Видання описує особливі умови постачання, які компанія Ілона Маска нібито отримала від виробника чипів. Інсайд. Джерело: The New York Times.</description>
+<category>Технології</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261223-1</guid>
+</item>
+<item>
+<title>Nvidia за рік узяла участь щонайменше у 148 інвестиційних раундах</title>
+<link>https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html</link>
+<description>Підрахунок за 2026 рік ґрунтується на даних Dealroom. Джерело: CNBC.</description>
+<category>Технології</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261223-2</guid>
+</item>
+<item>
+<title>Bloomberg: Франція та Німеччина не хочуть систему Palantir Maven у НАТО</title>
+<link>https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project</link>
+<description>Країни пояснюють відмову від AI-системи для визначення цілей міркуваннями суверенітету. Тим часом у Palantir з’являються конкуренти. Джерело: Bloomberg.</description>
+<category>Технології</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261223-3</guid>
+</item>
+<item>
+<title>Великі компанії готуються до термінової заміни шифрування</title>
+<link>https://www.axios.com/2026/12/23/ai-encryption-survival-clock</link>
+<description>Керівники з безпеки восьми великих фірм припускають, що на перехід може лишитися лише близько шести місяців. Прогноз. Джерело: Axios.</description>
+<category>Технології</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">tech-20261223-4</guid>
+</item>
 <item>
 <title>SpaceX уперше повернула обидва ступені Starship за один політ</title>
 <link>https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html</link>
@@ -394,6 +514,30 @@
 
 <!-- SEO та веброзробка -->
 <item>
+<title>Google Ads поки не блокує AI-агентів, попри чутки</title>
+<link>https://www.seroundtable.com/google-ads-ai-agents-block-42835.html</link>
+<description>Повідомлення про повне блокування агентних браузерів не підтвердилися. Водночас Google розіслала листи про те, що на окремих платформах такі інструменти заборонені. Джерело: Search Engine Roundtable.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Wed, 23 Dec 2026 14:51:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261223-1</guid>
+</item>
+<item>
+<title>Мюллер: самого контент-маркетингу замало для нового сайту в конкурентній ніші</title>
+<link>https://www.seroundtable.com/google-on-content-marketing-in-competitive-niches-42822.html</link>
+<description>Представник Google пояснив, що сайт має давати тривалу цінність і поза статтями, інакше пробитися в пошуку буде складно. Джерело: Search Engine Roundtable.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Wed, 23 Dec 2026 14:41:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261223-2</guid>
+</item>
+<item>
+<title>SEO-фахівці припускають, що Google візьметься за продаж «видимості в AI»</title>
+<link>https://www.seroundtable.com/google-ai-visibility-site-reputation-abuse-42837.html</link>
+<description>Приводом стала платна послуга The Atlantic, яка просуває рекламні матеріали у відповіді AI. Експерти вважають, що це може підпасти під правила про зловживання репутацією сайту, але Google змін не оголошувала. Думка. Джерело: Search Engine Roundtable.</description>
+<category>SEO та веброзробка</category>
+<pubDate>Wed, 23 Dec 2026 14:31:00 +0200</pubDate>
+<guid isPermaLink="false">seo-20261223-3</guid>
+</item>
+<item>
 <title>Шкідлива версія PyMilvus 3.0.6 викрадала ключі розробників</title>
 <link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
 <description>Зловмисники скористалися конвеєром випуску пакета й приблизно на пів години виклали в PyPI заражену збірку, націлену на доступи до хмар та AI-інструментів. Її вже прибрали; якщо ви встигли встановити 3.0.6, варто видалити пакет і замінити ключі. Джерело: The Hacker News.</description>
@@ -515,6 +659,46 @@
 </item>
 
 <!-- AI -->
+<item>
+<title>OSS Scanner від Anthropic допоміг виправити понад 21 тисячу вразливостей</title>
+<link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+<description>До програми долучилися 594 проєкти з відкритим кодом. Їм надіслали 85 077 звітів, а супровідники вже закрили 21 337 проблем. Це дані самої компанії. Джерело: Anthropic.</description>
+<category>AI</category>
+<pubDate>Wed, 23 Dec 2026 07:10:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261223-1</guid>
+</item>
+<item>
+<title>Tencent відкрила бета-версію моделі Hy4.1 Flash</title>
+<link>https://freshweights.com/launch/tencent-hunyuan-hy4-1-flash-lightweight-office-model-opens-public-beta/</link>
+<description>За твердженням компанії, легка модель перевершує Hy4 в офісних завданнях і коштує у 12 разів менше. Джерело: Fresh Weights.</description>
+<category>AI</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261223-2</guid>
+</item>
+<item>
+<title>OpenAI, Anthropic і Meta змагаються за користувачів голосового AI</title>
+<link>https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html</link>
+<description>Компанії розширюють набір голосових інструментів і роблять розмову одним із головних способів спілкування з AI. Джерело: CNBC.</description>
+<category>AI</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261223-3</guid>
+</item>
+<item>
+<title>FT: McKinsey обмежує витрати на AI спеціальним оптимізатором токенів</title>
+<link>https://aiweekly.co/alerts/ft-mckinsey-builds-token-optimizer-to-curb-ai-spend-after-consultant-token-use</link>
+<description>Інструмент упроваджують після того, як використання AI консультантами зросло приблизно в 30 разів. Джерело: AI Weekly з посиланням на Financial Times.</description>
+<category>AI</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261223-4</guid>
+</item>
+<item>
+<title>AI-розшифровка в поліції Британії забирає більше часу, ніж заощаджує</title>
+<link>https://aiweekly.co/alerts/uk-policeai-ai-transcription-takes-more-time-than-it-saves</link>
+<description>Такого висновку дійшла структура PoliceAI, яка вивчала застосування технології в роботі поліції. Джерело: AI Weekly з посиланням на Financial Times.</description>
+<category>AI</category>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0200</pubDate>
+<guid isPermaLink="false">ai-20261223-5</guid>
+</item>
 <item>
 <title>METR: 85% змодельованих атак обійшли монітори AI-агентів Anthropic</title>
 <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
